@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Xylem and phloem</title><desc>Water transport in xylem from roots to leaf; sugar transport in phloem from leaf to a storage or growth site.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#52636e"/></marker></defs>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Xylem and phloem</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<rect x="330" y="100" width="300" height="65" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="480.0" y="139.5" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Leaf (source)</text>
+<rect x="330" y="373" width="300" height="65" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="480.0" y="412.5" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Root (sink)</text>
+<path d="M400 366 L400 173" stroke="#46799b" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M560 173 L560 366" stroke="#9b692a" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="380" y="270" font-family="Arial,sans-serif" font-size="20" text-anchor="end" font-weight="normal" fill="#202124">Xylem: water</text>
+<text x="580" y="270" font-family="Arial,sans-serif" font-size="20" text-anchor="start" font-weight="normal" fill="#202124">Phloem: sugar</text>
+<path d="M630 132 L770 132" stroke="#46799b" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="800" y="115" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">Water vapour</text>
+</svg>

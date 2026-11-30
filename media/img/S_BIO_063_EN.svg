@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="480" viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Biogeochemical Cycles</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Biogeochemical Cycles</dc:title>
+    <dc:description>Illustrative ecosystem carbon budget: uptake 120, release 90 and export 10 g C per square metre per year.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360 
+L 720 360 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 357.586563 216.749375 
+L 420.013438 216.749375 
+Q 439.613438 216.749375 439.613438 197.149375 
+L 439.613438 170.050625 
+Q 439.613438 150.450625 420.013438 150.450625 
+L 357.586563 150.450625 
+Q 337.986563 150.450625 337.986563 170.050625 
+L 337.986563 197.149375 
+Q 337.986563 216.749375 357.586563 216.749375 
+z
+" style="fill: #e5f1ed; stroke: #217989; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 700; font-size: 28px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b49" x="388.8" y="191.32625" transform="rotate(-0 388.8 191.32625)">+20</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b49" x="388.8" y="241.02" transform="rotate(-0 388.8 241.02)">Stock change</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; fill: #253b49" transform="translate(133.223344 154.980703)">Uptake</text>
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; fill: #253b49" transform="translate(145.380375 171.777422)">120</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 220.303951 183.6 
+Q 271.583622 183.6 319.509192 183.6 
+" style="fill: none; stroke: #217989; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 314.709192 181.2 
+L 319.509192 183.6 
+L 314.709192 186 
+" style="fill: none; stroke: #217989; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 454.571077 172.360942 
+Q 500.688332 152.279855 543.730375 133.537825 
+" style="fill: none; stroke: #b86537; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 538.371339 133.253683 
+L 543.730375 133.537825 
+L 540.287641 137.654568 
+" style="fill: none; stroke: #b86537; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 454.518396 194.945471 
+Q 500.687329 218.399659 543.865902 240.33472 
+" style="fill: none; stroke: #b86537; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 540.673446 236.020995 
+L 543.865902 240.33472 
+L 538.499448 240.30045 
+" style="fill: none; stroke: #b86537; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #253b49" transform="translate(543.805125 127.424656)">Respiration</text>
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #253b49" transform="translate(574.3645 143.101594)">90</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #253b49" transform="translate(560.356844 238.784656)">Export</text>
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #253b49" transform="translate(574.3645 254.461594)">10</text>
+   </g>
+  </g>
+  <g id="text_6">
+   <text style="font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b49" x="360" y="28.077188" transform="rotate(-0 360 28.077188)">Biogeochemical Cycles</text>
+  </g>
+  <g id="text_7">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253b49" x="360" y="313.2" transform="rotate(-0 360 313.2)">All flows and changes: g C/m² per year</text>
+  </g>
+ </g>
+</svg>

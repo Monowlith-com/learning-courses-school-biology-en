@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Light microscopy and magnification</title><desc>Light passes through the specimen; objective and eyepiece magnify the image.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Light microscopy and magnification</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<path d="M440 105 L520 105 L510 145 L450 145 Z" fill="#e0e8eb" stroke="#394b54" stroke-width="3"/>
+<rect x="455" y="145" width="50" height="86" fill="#eee" stroke="#394b54" stroke-width="3"/>
+<path d="M455 231 L505 231 L515 275 L445 275 Z" fill="#e0e8eb" stroke="#394b54" stroke-width="3"/>
+<rect x="340" y="310" width="280" height="12" fill="#888"/>
+<rect x="445" y="300" width="70" height="10" fill="#b7d9d1" stroke="#536a4c"/>
+<circle cx="480" cy="390" r="26" fill="#f7e5a1" stroke="#9c852c" stroke-width="2"/>
+<path d="M480 363 V325 M480 300 V276" stroke="#bb8d26" stroke-width="3" stroke-dasharray="5 4"/>
+<path d="M520 125 L665 125" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="680" y="132" font-family="Arial,sans-serif" font-size="20" text-anchor="start" font-weight="normal" fill="#202124">Eyepiece 10×</text>
+<path d="M520 250 L665 250" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="680" y="257" font-family="Arial,sans-serif" font-size="20" text-anchor="start" font-weight="normal" fill="#202124">Objective 40×</text>
+<path d="M515 305 L665 305" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="680" y="312" font-family="Arial,sans-serif" font-size="20" text-anchor="start" font-weight="normal" fill="#202124">Specimen</text>
+<path d="M520 390 L665 390" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="680" y="397" font-family="Arial,sans-serif" font-size="20" text-anchor="start" font-weight="normal" fill="#202124">Light source</text>
+<text x="250" y="220" font-family="Arial,sans-serif" font-size="36" text-anchor="middle" font-weight="bold" fill="#202124">400×</text>
+</svg>

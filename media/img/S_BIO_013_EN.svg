@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Cellular respiration and ATP</title><desc>Glucose and oxygen are transformed; chemical energy enables ATP formation and cellular work, while heat is released.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#52636e"/></marker></defs>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Cellular respiration and ATP</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<rect x="45" y="130" width="180" height="65" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="135.0" y="169.5" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Glucose + O₂</text>
+<rect x="350" y="130" width="210" height="65" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="455.0" y="169.5" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Respiration</text>
+<rect x="720" y="130" width="195" height="65" rx="8" fill="#e8f0f7" stroke="#536a4c" stroke-width="2"/>
+<text x="817.5" y="169.5" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">CO₂ + H₂O</text>
+<rect x="60" y="318" width="180" height="65" rx="8" fill="#e8f0f7" stroke="#536a4c" stroke-width="2"/>
+<text x="150.0" y="357.5" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">ADP + Pᵢ</text>
+<rect x="360" y="318" width="130" height="65" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="425.0" y="357.5" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">ATP</text>
+<rect x="700" y="318" width="215" height="65" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="807.5" y="357.5" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Cellular work</text>
+<path d="M225 162 L340 162" stroke="#52636e" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M560 162 L710 162" stroke="#52636e" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M240 350 L350 350" stroke="#52636e" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M490 350 L690 350" stroke="#52636e" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M455 195 L425 310" stroke="#ac7a26" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M560 190 L665 250" stroke="#52636e" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="710" y="266" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" font-weight="normal" fill="#202124">Heat</text>
+</svg>

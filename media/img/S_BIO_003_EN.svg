@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Controlled comparison</title><desc>Only the factor under study differs systematically between groups; the outcome is measured consistently.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Controlled comparison</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<rect x="360" y="95" width="240" height="50" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="480" y="128" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">Hypothesis</text>
+<path d="M480 145 L480 175" stroke="#62676e" stroke-width="2" fill="none"/>
+<path d="M270 175 L690 175" stroke="#62676e" stroke-width="2" fill="none"/>
+<path d="M270 175 L270 200" stroke="#62676e" stroke-width="2" fill="none"/>
+<path d="M690 175 L690 200" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="140" y="200" width="260" height="68" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="270" y="225" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">Group A</text>
+<text x="270" y="250" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#202124">less water</text>
+<path d="M270 268 L270 315" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="140" y="315" width="260" height="50" rx="8" fill="#edf2f5" stroke="#617a8b" stroke-width="2"/>
+<text x="270" y="347" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">Measurement</text>
+<rect x="560" y="200" width="260" height="68" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="690" y="225" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">Group B</text>
+<text x="690" y="250" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#202124">more water</text>
+<path d="M690 268 L690 315" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="560" y="315" width="260" height="50" rx="8" fill="#edf2f5" stroke="#617a8b" stroke-width="2"/>
+<text x="690" y="347" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">Measurement</text>
+<path d="M270 365 L270 385" stroke="#62676e" stroke-width="2" fill="none"/>
+<path d="M690 365 L690 385" stroke="#62676e" stroke-width="2" fill="none"/>
+<path d="M270 385 L690 385" stroke="#62676e" stroke-width="2" fill="none"/>
+<path d="M480 385 L480 405" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="480" y="435" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" font-weight="normal" fill="#202124">Comparison</text>
+</svg>

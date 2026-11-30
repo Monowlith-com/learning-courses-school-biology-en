@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Matter cycling and energy flow</title><desc>Producers, consumers and decomposers are connected by organic matter; mineral nutrients return, while energy is released as heat.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#52636e"/></marker></defs>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Matter cycling and energy flow</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<rect x="85" y="142" width="200" height="65" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="185.0" y="181.5" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Plants</text>
+<rect x="665" y="142" width="210" height="65" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="770.0" y="181.5" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Herbivores</text>
+<rect x="370" y="312" width="220" height="65" rx="8" fill="#f3e8d8" stroke="#536a4c" stroke-width="2"/>
+<text x="480.0" y="351.5" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Decomposers</text>
+<rect x="85" y="312" width="200" height="65" rx="8" fill="#e8f0f7" stroke="#536a4c" stroke-width="2"/>
+<text x="185.0" y="351.5" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Mineral nutrients</text>
+<text x="185" y="102" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" font-weight="normal" fill="#202124">Light</text>
+<path d="M185 110 L185 135" stroke="#ac7a26" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M285 175 L655 175" stroke="#52636e" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M250 207 L370 310" stroke="#52636e" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M695 207 L590 310" stroke="#52636e" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M370 345 L295 345" stroke="#52636e" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M185 312 L185 215" stroke="#52636e" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<text x="480" y="252" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">Organic matter</text>
+<path d="M590 345 L750 345" stroke="#ac7a26" stroke-width="3" fill="none" marker-end="url(#arr)" stroke-dasharray="7 5"/>
+<text x="810" y="352" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" font-weight="normal" fill="#202124">Heat</text>
+<path d="M280 142 L335 100" stroke="#ac7a26" stroke-width="3" fill="none" marker-end="url(#arr)" stroke-dasharray="7 5"/>
+<text x="375" y="99" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#202124">Heat</text>
+<path d="M875 142 L910 100" stroke="#ac7a26" stroke-width="3" fill="none" marker-end="url(#arr)" stroke-dasharray="7 5"/>
+<text x="875" y="93" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#202124">Heat</text>
+</svg>

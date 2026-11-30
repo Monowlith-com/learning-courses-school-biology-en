@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Properties of living systems</title><desc>Cellular organisation links metabolism, regulation, development and inheritance.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Properties of living systems</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<rect x="365" y="180" width="230" height="76" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="480" y="224" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#202124">Cells</text>
+<path d="M480 218 L180 147" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="75" y="115" width="210" height="64" rx="8" fill="#fff" stroke="#617a8b" stroke-width="2"/>
+<text x="180" y="155" font-family="Arial,sans-serif" font-size="23" text-anchor="middle" font-weight="normal" fill="#202124">Metabolism</text>
+<path d="M480 218 L780 147" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="675" y="115" width="210" height="64" rx="8" fill="#fff" stroke="#617a8b" stroke-width="2"/>
+<text x="780" y="155" font-family="Arial,sans-serif" font-size="23" text-anchor="middle" font-weight="normal" fill="#202124">Regulation</text>
+<path d="M480 218 L180 352" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="75" y="320" width="210" height="64" rx="8" fill="#fff" stroke="#617a8b" stroke-width="2"/>
+<text x="180" y="360" font-family="Arial,sans-serif" font-size="23" text-anchor="middle" font-weight="normal" fill="#202124">Development</text>
+<path d="M480 218 L780 352" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="675" y="320" width="210" height="64" rx="8" fill="#fff" stroke="#617a8b" stroke-width="2"/>
+<text x="780" y="360" font-family="Arial,sans-serif" font-size="23" text-anchor="middle" font-weight="normal" fill="#202124">Inheritance</text>
+<rect x="365" y="180" width="230" height="76" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="480" y="224" font-family="Arial,sans-serif" font-size="27" text-anchor="middle" font-weight="bold" fill="#202124">Cells</text>
+</svg>

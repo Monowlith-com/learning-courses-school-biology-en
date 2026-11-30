@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Variation in plant measurements</title><desc>Simulated shoot lengths: group B has a greater range than group A.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Variation in plant measurements</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<path d="M155 125 L155 365" stroke="#e2e2e2" stroke-width="1" fill="none"/>
+<text x="155" y="392" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="normal" fill="#202124">0</text>
+<path d="M222 125 L222 365" stroke="#e2e2e2" stroke-width="1" fill="none"/>
+<text x="222" y="392" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="normal" fill="#202124">1</text>
+<path d="M289 125 L289 365" stroke="#e2e2e2" stroke-width="1" fill="none"/>
+<text x="289" y="392" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="normal" fill="#202124">2</text>
+<path d="M356 125 L356 365" stroke="#e2e2e2" stroke-width="1" fill="none"/>
+<text x="356" y="392" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="normal" fill="#202124">3</text>
+<path d="M423 125 L423 365" stroke="#e2e2e2" stroke-width="1" fill="none"/>
+<text x="423" y="392" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="normal" fill="#202124">4</text>
+<path d="M490 125 L490 365" stroke="#e2e2e2" stroke-width="1" fill="none"/>
+<text x="490" y="392" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="normal" fill="#202124">5</text>
+<path d="M557 125 L557 365" stroke="#e2e2e2" stroke-width="1" fill="none"/>
+<text x="557" y="392" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="normal" fill="#202124">6</text>
+<path d="M624 125 L624 365" stroke="#e2e2e2" stroke-width="1" fill="none"/>
+<text x="624" y="392" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="normal" fill="#202124">7</text>
+<path d="M691 125 L691 365" stroke="#e2e2e2" stroke-width="1" fill="none"/>
+<text x="691" y="392" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="normal" fill="#202124">8</text>
+<path d="M758 125 L758 365" stroke="#e2e2e2" stroke-width="1" fill="none"/>
+<text x="758" y="392" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="normal" fill="#202124">9</text>
+<path d="M825 125 L825 365" stroke="#e2e2e2" stroke-width="1" fill="none"/>
+<text x="825" y="392" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" font-weight="normal" fill="#202124">10</text>
+<text x="490" y="435" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Shoot length (cm)</text>
+<text x="130" y="190" font-family="Arial,sans-serif" font-size="19" text-anchor="end" font-weight="normal" fill="#202124">Group A</text>
+<text x="130" y="300" font-family="Arial,sans-serif" font-size="19" text-anchor="end" font-weight="normal" fill="#202124">Group B</text>
+<path d="M423 185 L557 185" stroke="#63798a" stroke-width="3" fill="none"/>
+<circle cx="423" cy="185" r="8" fill="#426b88"/>
+<circle cx="490" cy="185" r="8" fill="#426b88"/>
+<circle cx="557" cy="185" r="8" fill="#426b88"/>
+<path d="M490 163 l-8 -12 h16 z" fill="#ad622c"/>
+<path d="M356 295 L758 295" stroke="#63798a" stroke-width="3" fill="none"/>
+<circle cx="356" cy="295" r="8" fill="#426b88"/>
+<circle cx="557" cy="295" r="8" fill="#426b88"/>
+<circle cx="758" cy="295" r="8" fill="#426b88"/>
+<path d="M557 273 l-8 -12 h16 z" fill="#ad622c"/>
+<text x="800" y="101" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#202124">▼ Mean</text>
+<text x="800" y="125" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#202124">● Individual measurement</text>
+</svg>

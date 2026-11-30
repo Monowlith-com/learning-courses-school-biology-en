@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480"><title>Cardiovascular System</title><desc>Pulmonary and systemic circulation form a continuous blood path driven by the heart.</desc><rect width="960" height="480" fill="white"/><defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#52636e"/></marker></defs>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="26" text-anchor="middle" fill="#202124">Cardiovascular System</text>
+<path d="M48 67 H912" stroke="#bbb"/>
+<rect x="350" y="85" width="260" height="58" rx="8" fill="#e8f0f7" stroke="#52636e" stroke-width="2"/>
+<text x="480.0" y="121.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Lung capillaries</text>
+<rect x="65" y="200" width="250" height="90" rx="8" fill="#e8f0f7" stroke="#52636e" stroke-width="2"/>
+<text x="190.0" y="239.5" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Right heart</text>
+<text x="190.0" y="264.5" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Atrium → ventricle</text>
+<rect x="645" y="200" width="250" height="90" rx="8" fill="#f8e7e5" stroke="#52636e" stroke-width="2"/>
+<text x="770.0" y="239.5" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Left heart</text>
+<text x="770.0" y="264.5" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Atrium → ventricle</text>
+<rect x="350" y="365" width="260" height="60" rx="8" fill="#f8e7e5" stroke="#52636e" stroke-width="2"/>
+<text x="480.0" y="402.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Systemic capillaries</text>
+<path d="M315 210 L350 145" fill="none" stroke="#52636e" stroke-width="3" marker-end="url(#arr)"/>
+<path d="M610 145 L645 210" fill="none" stroke="#52636e" stroke-width="3" marker-end="url(#arr)"/>
+<path d="M645 285 L610 365" fill="none" stroke="#52636e" stroke-width="3" marker-end="url(#arr)"/>
+<path d="M350 365 L315 285" fill="none" stroke="#52636e" stroke-width="3" marker-end="url(#arr)"/>
+<text x="185" y="135" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" fill="#202124">Pulmonary arteries</text>
+<text x="775" y="135" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" fill="#202124">Pulmonary veins</text>
+<text x="770" y="365" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" fill="#202124">Aorta</text>
+<text x="185" y="365" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" fill="#202124">Systemic veins</text>
+</svg>

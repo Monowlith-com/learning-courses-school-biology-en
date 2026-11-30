@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Levels of organisation</title><desc>A plant connects cellular, tissue, organ, organism and ecosystem levels.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Levels of organisation</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<rect x="40" y="205" width="155" height="80" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="117" y="250" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#202124">Cell</text>
+<path d="M195 245 L220 245" stroke="#62676e" stroke-width="2" fill="none"/><path d="M212 240 L220 245 L212 250" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="220" y="205" width="155" height="80" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="297" y="250" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#202124">Tissue</text>
+<path d="M375 245 L400 245" stroke="#62676e" stroke-width="2" fill="none"/><path d="M392 240 L400 245 L392 250" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="400" y="205" width="155" height="80" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="477" y="250" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#202124">Organ</text>
+<path d="M555 245 L580 245" stroke="#62676e" stroke-width="2" fill="none"/><path d="M572 240 L580 245 L572 250" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="580" y="205" width="155" height="80" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="657" y="250" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#202124">Organism</text>
+<path d="M735 245 L760 245" stroke="#62676e" stroke-width="2" fill="none"/><path d="M752 240 L760 245 L752 250" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="760" y="205" width="155" height="80" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="837" y="250" font-family="Arial,sans-serif" font-size="19" text-anchor="middle" font-weight="normal" fill="#202124">Ecosystem</text>
+<text x="480" y="350" font-family="Arial,sans-serif" font-size="23" text-anchor="middle" font-weight="normal" fill="#202124">Example: multicellular plant</text>
+</svg>

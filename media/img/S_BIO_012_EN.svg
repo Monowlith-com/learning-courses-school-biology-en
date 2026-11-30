@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Photosynthesis balance</title><desc>CO₂ and water provide atoms; light provides energy. Organic products and oxygen are formed.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#52636e"/></marker></defs>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Photosynthesis balance</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<rect x="55" y="150" width="180" height="60" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="145.0" y="187.0" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">6 CO₂</text>
+<rect x="55" y="295" width="180" height="60" rx="8" fill="#e8f0f7" stroke="#536a4c" stroke-width="2"/>
+<text x="145.0" y="332.0" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">6 H₂O</text>
+<rect x="370" y="202" width="220" height="95" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="480.0" y="256.5" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Chloroplast</text>
+<rect x="725" y="150" width="180" height="60" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="815.0" y="187.0" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">C₆H₁₂O₆</text>
+<rect x="725" y="295" width="180" height="60" rx="8" fill="#e8f0f7" stroke="#536a4c" stroke-width="2"/>
+<text x="815.0" y="332.0" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">6 O₂</text>
+<text x="480" y="112" font-family="Arial,sans-serif" font-size="23" text-anchor="middle" font-weight="normal" fill="#202124">Light energy</text>
+<path d="M480 125 L480 195" stroke="#ac7a26" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M235 180 L360 230" stroke="#52636e" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M235 325 L360 272" stroke="#52636e" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M590 230 L715 180" stroke="#52636e" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M590 272 L715 325" stroke="#52636e" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+</svg>

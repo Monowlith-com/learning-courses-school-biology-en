@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480"><title>Enzymes and Digestion</title><desc>Digestion breaks down food; absorption transfers suitable substances into blood or lymph.</desc><rect width="960" height="480" fill="white"/><defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#52636e"/></marker></defs>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="26" text-anchor="middle" fill="#202124">Enzymes and Digestion</text>
+<path d="M48 67 H912" stroke="#bbb"/>
+<rect x="30" y="115" width="195" height="68" rx="8" fill="#eef3e8" stroke="#52636e" stroke-width="2"/>
+<text x="127.5" y="156.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Mouth</text>
+<rect x="265" y="115" width="195" height="68" rx="8" fill="#eef3e8" stroke="#52636e" stroke-width="2"/>
+<text x="362.5" y="156.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Stomach</text>
+<rect x="500" y="115" width="195" height="68" rx="8" fill="#eef3e8" stroke="#52636e" stroke-width="2"/>
+<text x="597.5" y="156.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Small intestine</text>
+<rect x="735" y="115" width="195" height="68" rx="8" fill="#eef3e8" stroke="#52636e" stroke-width="2"/>
+<text x="832.5" y="156.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Large intestine</text>
+<path d="M225 149 L255 149" fill="none" stroke="#52636e" stroke-width="3" marker-end="url(#arr)"/>
+<path d="M460 149 L490 149" fill="none" stroke="#52636e" stroke-width="3" marker-end="url(#arr)"/>
+<path d="M695 149 L725 149" fill="none" stroke="#52636e" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="275" y="255" width="205" height="66" rx="8" fill="#eef3e8" stroke="#52636e" stroke-width="2"/>
+<text x="377.5" y="295.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Bile / enzymes</text>
+<path d="M480 270 L568 187" fill="none" stroke="#52636e" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="525" y="370" width="195" height="65" rx="8" fill="#e8f0f7" stroke="#52636e" stroke-width="2"/>
+<text x="622.5" y="409.5" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Blood / lymph</text>
+<path d="M597 185 L620 365" fill="none" stroke="#52636e" stroke-width="3" marker-end="url(#arr)"/>
+<text x="740" y="290" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" fill="#202124">Absorption</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Path of a secreted protein</title><desc>Schematic movement of a protein via rough ER, Golgi and vesicles to the cell membrane.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Path of a secreted protein</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<rect x="35" y="205" width="160" height="85" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="115" y="254" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Rough ER</text>
+<path d="M195 247 L220 247" stroke="#62676e" stroke-width="2" fill="none"/><path d="M212 242 L220 247 L212 252" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="220" y="205" width="160" height="85" rx="8" fill="#edf2f5" stroke="#536a4c" stroke-width="2"/>
+<text x="300" y="254" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Vesicle</text>
+<path d="M380 247 L405 247" stroke="#62676e" stroke-width="2" fill="none"/><path d="M397 242 L405 247 L397 252" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="405" y="205" width="160" height="85" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="485" y="254" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Golgi</text>
+<path d="M565 247 L590 247" stroke="#62676e" stroke-width="2" fill="none"/><path d="M582 242 L590 247 L582 252" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="590" y="205" width="160" height="85" rx="8" fill="#edf2f5" stroke="#536a4c" stroke-width="2"/>
+<text x="670" y="254" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Vesicle</text>
+<path d="M750 247 L775 247" stroke="#62676e" stroke-width="2" fill="none"/><path d="M767 242 L775 247 L767 252" stroke="#62676e" stroke-width="2" fill="none"/>
+<rect x="775" y="205" width="160" height="85" rx="8" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<text x="855" y="254" font-family="Arial,sans-serif" font-size="21" text-anchor="middle" font-weight="normal" fill="#202124">Export</text>
+</svg>

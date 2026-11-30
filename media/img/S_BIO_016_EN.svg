@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480"><title>Nutrients and Balanced Nutrition</title><desc>Food constituents perform different, partly overlapping roles in the body.</desc><rect width="960" height="480" fill="white"/><defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#52636e"/></marker></defs>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="26" text-anchor="middle" fill="#202124">Nutrients and Balanced Nutrition</text>
+<path d="M48 67 H912" stroke="#bbb"/>
+<rect x="70" y="90" width="325" height="54" rx="8" fill="#eef3e8" stroke="#52636e" stroke-width="2"/>
+<text x="232.5" y="124.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Carbohydrates</text>
+<path d="M395 117 L555 117" fill="none" stroke="#52636e" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="560" y="90" width="330" height="54" rx="8" fill="#e8f0f7" stroke="#52636e" stroke-width="2"/>
+<text x="725.0" y="124.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Energy, building blocks</text>
+<rect x="70" y="162" width="325" height="54" rx="8" fill="#eef3e8" stroke="#52636e" stroke-width="2"/>
+<text x="232.5" y="196.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Fats</text>
+<path d="M395 189 L555 189" fill="none" stroke="#52636e" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="560" y="162" width="330" height="54" rx="8" fill="#e8f0f7" stroke="#52636e" stroke-width="2"/>
+<text x="725.0" y="196.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Storage, membranes</text>
+<rect x="70" y="234" width="325" height="54" rx="8" fill="#eef3e8" stroke="#52636e" stroke-width="2"/>
+<text x="232.5" y="268.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Proteins</text>
+<path d="M395 261 L555 261" fill="none" stroke="#52636e" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="560" y="234" width="330" height="54" rx="8" fill="#e8f0f7" stroke="#52636e" stroke-width="2"/>
+<text x="725.0" y="268.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Amino acids</text>
+<rect x="70" y="306" width="325" height="54" rx="8" fill="#eef3e8" stroke="#52636e" stroke-width="2"/>
+<text x="232.5" y="340.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Vitamins, minerals</text>
+<path d="M395 333 L555 333" fill="none" stroke="#52636e" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="560" y="306" width="330" height="54" rx="8" fill="#e8f0f7" stroke="#52636e" stroke-width="2"/>
+<text x="725.0" y="340.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Regulation, structure</text>
+<rect x="70" y="378" width="325" height="54" rx="8" fill="#eef3e8" stroke="#52636e" stroke-width="2"/>
+<text x="232.5" y="412.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Water, fibre</text>
+<path d="M395 405 L555 405" fill="none" stroke="#52636e" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="560" y="378" width="330" height="54" rx="8" fill="#e8f0f7" stroke="#52636e" stroke-width="2"/>
+<text x="725.0" y="412.0" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Transport, gut function</text>
+</svg>

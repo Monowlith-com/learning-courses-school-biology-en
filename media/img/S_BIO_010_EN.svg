@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Tissues cooperate in an organ</title><desc>Simplified intestinal wall with epithelium, connective tissue, muscle and a nerve signal.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Tissues cooperate in an organ</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<text x="480" y="120" font-family="Arial,sans-serif" font-size="25" text-anchor="middle" font-weight="normal" fill="#202124">Intestinal lumen</text>
+<rect x="130" y="150" width="560" height="60" fill="#dcebd5" stroke="#536a4c"/>
+<path d="M130 150 L130 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M158 150 L158 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M186 150 L186 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M214 150 L214 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M242 150 L242 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M270 150 L270 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M298 150 L298 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M326 150 L326 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M354 150 L354 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M382 150 L382 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M410 150 L410 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M438 150 L438 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M466 150 L466 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M494 150 L494 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M522 150 L522 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M550 150 L550 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M578 150 L578 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M606 150 L606 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M634 150 L634 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<path d="M662 150 L662 210" stroke="#536a4c" stroke-width="1" fill="none"/>
+<rect x="130" y="210" width="560" height="85" fill="#f0e8d9" stroke="#9b875d"/>
+<path d="M150 256 Q250 225 350 256 T550 256 T670 256" stroke="#a44840" stroke-width="6" fill="none"/>
+<rect x="130" y="295" width="560" height="94" fill="#e8cfca" stroke="#9b5e50"/>
+<path d="M145 310 L675 310" stroke="#b77b70" stroke-width="3" fill="none"/>
+<path d="M145 330 L675 330" stroke="#b77b70" stroke-width="3" fill="none"/>
+<path d="M145 350 L675 350" stroke="#b77b70" stroke-width="3" fill="none"/>
+<path d="M145 370 L675 370" stroke="#b77b70" stroke-width="3" fill="none"/>
+<path d="M145 410 Q225 390 300 410 T455 410 T675 410" fill="none" stroke="#ad622c" stroke-width="4"/>
+<path d="M690 180 L725 180" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="735" y="187" font-family="Arial,sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#202124">Epithelium</text>
+<path d="M690 250 L725 250" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="735" y="257" font-family="Arial,sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#202124">Connective tissue</text>
+<path d="M690 340 L725 340" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="735" y="347" font-family="Arial,sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#202124">Muscle</text>
+<path d="M690 410 L725 410" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="735" y="417" font-family="Arial,sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#202124">Nerve signal</text>
+</svg>

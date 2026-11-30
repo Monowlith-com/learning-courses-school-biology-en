@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Basic organs of a vascular plant</title><desc>Shoot axis and leaves above the soil surface, branching root system below; schematic.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#52636e"/></marker></defs>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Basic organs of a vascular plant</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<rect x="70" y="275" width="820" height="175" fill="#f1e7d5"/>
+<path d="M70 275 L890 275" stroke="#866f4b" stroke-width="3" fill="none"/>
+<path d="M480 278 Q465 215 482 115" fill="none" stroke="#47704e" stroke-width="9"/>
+<path d="M480 205 Q396 105 280 156 Q310 246 480 205 M477 164 Q537 72 650 116 Q613 198 477 164" fill="#9cc694" stroke="#47704e" stroke-width="3"/>
+<path d="M480 205 L300 160" stroke="#47704e" stroke-width="2" fill="none"/>
+<path d="M477 164 L630 120" stroke="#47704e" stroke-width="2" fill="none"/>
+<path d="M480 275 Q470 352 460 435 M475 300 Q410 305 345 390 M470 335 Q531 345 610 413 M465 365 Q410 380 397 438 M500 342 Q555 345 580 368 M408 330 Q370 322 340 341 M539 360 Q550 405 540 437" fill="none" stroke="#946839" stroke-width="5" stroke-linecap="round"/>
+<path d="M325 160 L195 110" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="195" y="102" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">Leaf</text>
+<path d="M480 225 L725 220" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="725" y="212" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">Shoot axis</text>
+<path d="M690 275 L780 255" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="780" y="247" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">Soil surface</text>
+<path d="M460 405 L220 410" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="220" y="402" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">Root</text>
+<path d="M580 368 L745 385" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="745" y="377" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">Fine root</text>
+</svg>

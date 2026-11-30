@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Osmosis in a two-chamber model</title><desc>Water can cross the membrane; impermeant sugar remains on its respective side.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Osmosis in a two-chamber model</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<rect x="80" y="155" width="800" height="230" fill="#edf5f9" stroke="#617a8b" stroke-width="2"/>
+<path d="M480 155 V385" stroke="#526c7c" stroke-width="6" stroke-dasharray="8 6"/>
+<text x="280" y="130" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" font-weight="normal" fill="#202124">0.1 mol/l sugar</text>
+<text x="680" y="130" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" font-weight="normal" fill="#202124">0.3 mol/l sugar</text>
+<text x="480" y="410" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">Membrane</text>
+<path d="M365 272 L595 272" stroke="#62676e" stroke-width="2" fill="none"/><path d="M587 267 L595 272 L587 277" stroke="#62676e" stroke-width="2" fill="none"/>
+<text x="480" y="250" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" font-weight="normal" fill="#202124">Net water flow</text>
+<circle cx="165" cy="195" r="12" fill="#ad622c"/>
+<circle cx="300" cy="325" r="12" fill="#ad622c"/>
+<circle cx="375" cy="355" r="12" fill="#ad622c"/>
+<circle cx="560" cy="190" r="12" fill="#ad622c"/>
+<circle cx="650" cy="205" r="12" fill="#ad622c"/>
+<circle cx="750" cy="190" r="12" fill="#ad622c"/>
+<circle cx="810" cy="240" r="12" fill="#ad622c"/>
+<circle cx="570" cy="330" r="12" fill="#ad622c"/>
+<circle cx="675" cy="350" r="12" fill="#ad622c"/>
+<circle cx="805" cy="340" r="12" fill="#ad622c"/>
+<circle cx="735" cy="315" r="12" fill="#ad622c"/>
+<circle cx="850" cy="370" r="12" fill="#ad622c"/>
+<text x="480" y="455" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">● Sugar</text>
+</svg>

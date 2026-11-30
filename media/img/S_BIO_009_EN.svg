@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Replication and distribution</title><desc>Simplified model with two chromosomes: DNA replication followed by equal distribution.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Replication and distribution</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<text x="165" y="115" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" font-weight="normal" fill="#202124">Before S phase</text>
+<text x="445" y="115" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" font-weight="normal" fill="#202124">After S phase</text>
+<text x="770" y="115" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" font-weight="normal" fill="#202124">Daughter cells</text>
+<circle cx="165" cy="250" r="65" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<circle cx="445" cy="250" r="65" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<circle cx="770" cy="180" r="65" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<circle cx="770" cy="325" r="65" fill="#eef3e8" stroke="#536a4c" stroke-width="2"/>
+<path d="M145 226 L145 274" stroke="#426b88" stroke-width="7" fill="none"/>
+<path d="M185 226 L185 274" stroke="#ad622c" stroke-width="7" fill="none"/>
+<path d="M750 156 L750 204" stroke="#426b88" stroke-width="7" fill="none"/>
+<path d="M790 156 L790 204" stroke="#ad622c" stroke-width="7" fill="none"/>
+<path d="M750 301 L750 349" stroke="#426b88" stroke-width="7" fill="none"/>
+<path d="M790 301 L790 349" stroke="#ad622c" stroke-width="7" fill="none"/>
+<path d="M412 225 L438 275" stroke="#426b88" stroke-width="6" fill="none"/>
+<path d="M438 225 L412 275" stroke="#426b88" stroke-width="6" fill="none"/>
+<path d="M452 225 L478 275" stroke="#ad622c" stroke-width="6" fill="none"/>
+<path d="M478 225 L452 275" stroke="#ad622c" stroke-width="6" fill="none"/>
+<path d="M235 250 L375 250" stroke="#62676e" stroke-width="2" fill="none"/><path d="M367 245 L375 250 L367 255" stroke="#62676e" stroke-width="2" fill="none"/>
+<path d="M515 250 L690 250" stroke="#62676e" stroke-width="2" fill="none"/><path d="M682 245 L690 250 L682 255" stroke="#62676e" stroke-width="2" fill="none"/>
+</svg>

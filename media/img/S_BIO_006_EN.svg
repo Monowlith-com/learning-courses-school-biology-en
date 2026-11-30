@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+<title>Comparison of animal and plant cells</title><desc>Schematic cell models with nuclei, mitochondria and typical plant structures; not to scale.</desc>
+<rect width="960" height="480" fill="#fff"/>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#202124">Comparison of animal and plant cells</text>
+<path d="M48 67 L912 67" stroke="#b4b4b4" stroke-width="1" fill="none"/>
+<text x="260" y="110" font-family="Arial,sans-serif" font-size="24" text-anchor="middle" font-weight="normal" fill="#202124">Animal cell</text>
+<text x="700" y="110" font-family="Arial,sans-serif" font-size="24" text-anchor="middle" font-weight="normal" fill="#202124">Plant cell</text>
+<ellipse cx="260" cy="260" rx="156" ry="128" fill="#eef3e8" stroke="#536a4c" stroke-width="4"/>
+<rect x="540" y="130" width="320" height="270" rx="20" fill="#e5eddd" stroke="#536a4c" stroke-width="10"/>
+<rect x="551" y="141" width="298" height="248" rx="15" fill="#f1f5e8" stroke="#536a4c" stroke-width="2"/>
+<rect x="670" y="190" width="158" height="163" rx="25" fill="#dcecf5" stroke="#617a8b" stroke-width="2"/>
+<circle cx="220" cy="220" r="39" fill="#d9c8e2" stroke="#755a87" stroke-width="2"/>
+<text x="220" y="226" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">N</text>
+<circle cx="610" cy="220" r="39" fill="#d9c8e2" stroke="#755a87" stroke-width="2"/>
+<text x="610" y="226" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">N</text>
+<ellipse cx="310" cy="300" rx="37" ry="19" fill="#f6d9ae" stroke="#9b692a" stroke-width="2"/>
+<path d="M286 300 q8 -15 16 0 t16 0 t16 0" fill="none" stroke="#9b692a" stroke-width="2"/>
+<text x="310" y="306" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#202124">M</text>
+<ellipse cx="604" cy="325" rx="37" ry="19" fill="#f6d9ae" stroke="#9b692a" stroke-width="2"/>
+<path d="M580 325 q8 -15 16 0 t16 0 t16 0" fill="none" stroke="#9b692a" stroke-width="2"/>
+<text x="604" y="331" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#202124">M</text>
+<ellipse cx="714" cy="164" rx="28" ry="14" fill="#88ba78" stroke="#536a4c"/>
+<text x="714" y="170" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#202124">C</text>
+<ellipse cx="795" cy="365" rx="28" ry="14" fill="#88ba78" stroke="#536a4c"/>
+<text x="795" y="371" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#202124">C</text>
+<text x="748" y="270" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" font-weight="normal" fill="#202124">V</text>
+<text x="875" y="150" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#202124">W</text>
+<text x="480" y="435" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#202124">N = Nucleus   M = Mitochondrion   W = Cell wall</text>
+<text x="480" y="465" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#202124">V = Vacuole   C = Chloroplast</text>
+</svg>

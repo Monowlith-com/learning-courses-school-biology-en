@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480"><title>Blood and Its Components</title><desc>Plasma, erythrocytes, leukocytes and platelets perform different transport, protective and regulatory roles.</desc><rect width="960" height="480" fill="white"/><defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#52636e"/></marker></defs>
+<text x="480" y="45" font-family="Arial,sans-serif" font-size="26" text-anchor="middle" fill="#202124">Blood and Its Components</text>
+<path d="M48 67 H912" stroke="#bbb"/>
+<rect x="35" y="300" width="185" height="100" rx="8" fill="#e8f0f7" stroke="#52636e" stroke-width="2"/>
+<text x="127.5" y="344.5" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Plasma</text>
+<text x="127.5" y="369.5" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">dissolved solutes</text>
+<rect x="70" y="125" width="115" height="120" rx="20" fill="#f5dfa2" stroke="#977b35"/>
+<rect x="270" y="300" width="185" height="100" rx="8" fill="#e8f0f7" stroke="#52636e" stroke-width="2"/>
+<text x="362.5" y="344.5" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Erythrocytes</text>
+<text x="362.5" y="369.5" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">O₂ transport</text>
+<ellipse cx="362" cy="185" rx="63" ry="42" fill="#ce6b63" stroke="#8c3636" stroke-width="3"/><ellipse cx="362" cy="185" rx="30" ry="16" fill="#ec9b90"/>
+<rect x="505" y="300" width="185" height="100" rx="8" fill="#e8f0f7" stroke="#52636e" stroke-width="2"/>
+<text x="597.5" y="344.5" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Leukocytes</text>
+<text x="597.5" y="369.5" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Immune defence</text>
+<circle cx="597" cy="185" r="61" fill="#dce9f4" stroke="#52636e" stroke-width="3"/><path d="M573 160 q60 -20 43 35 q-30 45 -43 -35" fill="#806b9e"/>
+<rect x="740" y="300" width="185" height="100" rx="8" fill="#e8f0f7" stroke="#52636e" stroke-width="2"/>
+<text x="832.5" y="344.5" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Platelets</text>
+<text x="832.5" y="369.5" font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#202124">Haemostasis</text>
+<ellipse cx="785" cy="155" rx="15" ry="9" fill="#ba9bd1" stroke="#806b9e"/>
+<ellipse cx="830" cy="195" rx="15" ry="9" fill="#ba9bd1" stroke="#806b9e"/>
+<ellipse cx="870" cy="165" rx="15" ry="9" fill="#ba9bd1" stroke="#806b9e"/>
+</svg>
